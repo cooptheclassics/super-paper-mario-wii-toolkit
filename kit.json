@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "super-paper-mario-wii-toolkit",
+  "name": "Super Paper Mario Co-op Kit",
+  "system": "Wii",
+  "edition": "USA v1.0",
+  "mode": "2-4 players control party members",
+  "requirements": "Super Paper Mario USA v1.0 ROM, Wii emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/super-paper-mario-wii-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
